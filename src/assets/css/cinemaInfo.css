@@ -1,0 +1,125 @@
+.cinemaInfo {
+    width: 100%;
+    font-family: '黑体';
+}
+.cinemaInfo1 {
+    width: 100%;
+    height: 400px;
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+}
+.cinemaInfo2 {
+    width: 70%;
+    height: 100%;
+}
+.cinemaInfo3 {
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: bold;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #6D6D6D;
+}
+.cinemaInfo4 {
+    display: flex;
+    justify-content: space-between
+}
+.cinemaInfo5 {
+    width: 30%;
+    height: 330px;
+}
+.cinemaInfo5>img {
+    margin-top: 20px;
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+}
+.cinemaInfo6 {
+    width: 37%;
+    height: 330px;
+}
+.cinemaInfo7 {
+    width: 100%;
+    margin-top: 20px;
+    color: #ffffff;
+}
+.cinemaInfo8 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.cinemaInfo9 {
+    width: 70%;
+    margin-top: 20px;
+}
+.cinemaInfo10 {
+    font-size: 20px;
+    font-weight: bold;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+.cinemaInfo11 {
+    cursor: pointer;
+    width: 100%;
+    height: 200px;
+    border: 1px solid #EEEEEE;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+.cinemaInfo12 {
+    width: 15%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cinemaInfo12>img {
+    width: 94%;
+    height: 94%;
+    object-fit: cover;
+}
+.cinemaInfo13 {
+    width: 83%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cinemaInfo14 {
+    width: 100%;
+    height: 94%;
+}
+.cinemaInfo15 {
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #EE002A;
+    font-size: 20px;
+    border-bottom: 1px solid #CBCBCB;
+}
+.cinemaInfo16 {
+    margin-right: 15px;
+    font-size: 12px;
+    cursor: pointer;
+}
+.cinemaInfo17 {
+    width: 100%;
+    height: 170px;
+}
+.cinemaInfo18 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.cinemaInfo19 {
+    margin-top: 20px;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
